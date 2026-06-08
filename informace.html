@@ -1,0 +1,1217 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Průvodce PUR izolací | Typy pěny, použití, cena a příprava</title>
+  <meta name="description" content="Praktický průvodce PUR izolací. Zjistěte rozdíl mezi otevřenou a uzavřenou pěnou, vhodné použití, co ovlivňuje cenu, jak připravit prostor a kdy PUR pěnu nedoporučit.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #0B1220;
+      --graphite: #111827;
+      --panel: #1E293B;
+      --soft: #F5F7FA;
+      --white: #FFFFFF;
+      --muted: #64748B;
+      --line: #DCE3EC;
+      --green: #16A34A;
+      --green-bright: #22C55E;
+      --amber: #FBBF24;
+      --radius: 18px;
+      --shadow: 0 24px 70px rgba(11, 18, 32, .16);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--soft);
+      line-height: 1.55;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1440px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(11, 18, 32, .92);
+      color: var(--white);
+      border-bottom: 1px solid rgba(255,255,255,.1);
+      backdrop-filter: blur(18px) saturate(130%);
+      box-shadow: 0 18px 42px rgba(0,0,0,.22);
+    }
+
+    .nav {
+      min-height: 96px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .logo {
+      position: relative;
+      display: flex;
+      align-items: center;
+      align-self: stretch;
+      width: 390px;
+      padding-right: 42px;
+      isolation: isolate;
+    }
+
+    .logo::before {
+      position: absolute;
+      inset: 0;
+      right: -38px;
+      z-index: -1;
+      background: #fff;
+      clip-path: polygon(0 0, 88% 0, 100% 100%, 0 100%);
+      content: "";
+    }
+
+    .logo::after {
+      position: absolute;
+      left: 0;
+      right: 14px;
+      bottom: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--green-bright), rgba(34,197,94,0));
+      content: "";
+    }
+
+    .logo img {
+      width: 340px;
+      max-height: 72px;
+      object-fit: contain;
+    }
+
+    .menu {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.82);
+    }
+
+    .menu a {
+      position: relative;
+      padding: 12px 0;
+      transition: color .2s ease;
+    }
+
+    .menu a::after {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 4px;
+      height: 2px;
+      transform: scaleX(0);
+      transform-origin: left;
+      background: var(--green-bright);
+      content: "";
+      transition: transform .2s ease;
+    }
+
+    .menu a:hover,
+    .menu a.is-active { color: #fff; }
+    .menu a:hover::after,
+    .menu a.is-active::after { transform: scaleX(1); }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 12px 22px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--green-bright), var(--green));
+      color: #fff;
+      font-size: 13px;
+      font-weight: 900;
+      text-transform: uppercase;
+      box-shadow: 0 18px 34px rgba(22,163,74,.32);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 24px 46px rgba(22,163,74,.42);
+    }
+
+    .guide-hero {
+      position: relative;
+      min-height: auto;
+      display: grid;
+      align-items: center;
+      color: #fff;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 72% 22%, rgba(34,197,94,.18), transparent 30%),
+        linear-gradient(135deg, #0B1220, #111827 58%, #1E293B);
+      isolation: isolate;
+    }
+
+    .guide-hero::before {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(90deg, rgba(255,255,255,.04), transparent 42%),
+        repeating-linear-gradient(90deg, rgba(255,255,255,.035) 0 1px, transparent 1px 120px);
+      content: "";
+    }
+
+    .guide-hero::after {
+      position: absolute;
+      right: -9vw;
+      bottom: -18vh;
+      width: 48vw;
+      height: 30vh;
+      background: rgba(22,163,74,.2);
+      transform: skewX(-22deg);
+      content: "";
+    }
+
+    .hero-inner {
+      max-width: 1120px;
+      padding: 44px 0 42px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      color: var(--green-bright);
+      font-size: 13px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+    }
+
+    .eyebrow::before {
+      width: 52px;
+      height: 3px;
+      background: var(--green-bright);
+      content: "";
+    }
+
+    h1, h2, h3, p { margin-top: 0; }
+
+    h1 {
+      max-width: 920px;
+      margin-bottom: 14px;
+      font-family: Sora, Inter, sans-serif;
+      font-size: clamp(34px, 4vw, 58px);
+      line-height: 1;
+      letter-spacing: -.045em;
+    }
+
+    .hero-lead {
+      max-width: 760px;
+      margin-bottom: 22px;
+      color: rgba(255,255,255,.84);
+      font-size: clamp(17px, 1.35vw, 21px);
+      line-height: 1.35;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-hint {
+      margin: 18px 0 0;
+      color: rgba(255,255,255,.7);
+      font-weight: 700;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 14px 20px;
+      border-radius: 14px;
+      border: 1px solid transparent;
+      font-size: 14px;
+      font-weight: 900;
+      text-transform: uppercase;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--green-bright), var(--green));
+      color: #fff;
+      box-shadow: 0 22px 50px rgba(22,163,74,.34);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 28px 64px rgba(22,163,74,.48);
+    }
+
+    .btn-ghost {
+      color: #fff;
+      background: rgba(255,255,255,.08);
+      border-color: rgba(255,255,255,.2);
+      backdrop-filter: blur(14px);
+    }
+
+    .btn-ghost:hover { background: rgba(255,255,255,.13); transform: translateY(-2px); }
+
+    section { padding: 86px 0; }
+
+    .guide-toc {
+      padding: 42px 0 70px;
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .guide-toc h2 {
+      margin-bottom: 22px;
+      font-family: Sora, Inter, sans-serif;
+      font-size: clamp(28px, 3vw, 46px);
+      line-height: 1.05;
+      letter-spacing: -.035em;
+    }
+
+    .toc-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      counter-reset: toc;
+    }
+
+    .toc-grid a {
+      position: relative;
+      display: flex;
+      align-items: center;
+      min-height: 64px;
+      padding: 16px 46px 16px 18px;
+      border-radius: 14px;
+      background: var(--soft);
+      color: var(--ink);
+      font-weight: 850;
+      box-shadow: 0 12px 28px rgba(11, 18, 32, .06);
+      transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+      counter-increment: toc;
+    }
+
+    .toc-grid a::before {
+      margin-right: 12px;
+      color: var(--green);
+      font-weight: 900;
+      content: counter(toc, decimal-leading-zero);
+    }
+
+    .toc-grid a::after {
+      position: absolute;
+      right: 18px;
+      color: var(--green);
+      content: "→";
+      transition: transform .2s ease;
+    }
+
+    .toc-grid a:hover {
+      background: #fff;
+      box-shadow: 0 18px 42px rgba(22,163,74,.16);
+      transform: translateY(-2px);
+    }
+
+    .toc-grid a:hover::after { transform: translateX(4px); }
+
+    .section-title {
+      display: grid;
+      grid-template-columns: minmax(0, 620px) minmax(280px, 1fr);
+      gap: 60px;
+      align-items: end;
+      margin-bottom: 42px;
+    }
+
+    .section-title h2 {
+      margin-bottom: 0;
+      font-family: Sora, Inter, sans-serif;
+      font-size: clamp(38px, 4vw, 70px);
+      line-height: .98;
+      letter-spacing: -.045em;
+    }
+
+    .section-title p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .dark {
+      color: #fff;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(34,197,94,.16), transparent 32%),
+        linear-gradient(135deg, var(--ink), var(--panel));
+    }
+
+    .dark .section-title p,
+    .dark .card p,
+    .dark .list-card li { color: rgba(255,255,255,.72); }
+
+    .grid-4,
+    .grid-3,
+    .grid-2 {
+      display: grid;
+      gap: 22px;
+    }
+
+    .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+    .card {
+      position: relative;
+      min-height: 100%;
+      padding: 30px;
+      border-radius: var(--radius);
+      background: #fff;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .card::before {
+      display: block;
+      width: 42px;
+      height: 4px;
+      margin-bottom: 26px;
+      background: var(--green-bright);
+      content: "";
+    }
+
+    .dark .card {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.09);
+      box-shadow: 0 30px 80px rgba(0,0,0,.26);
+      backdrop-filter: blur(16px);
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      font-size: 24px;
+      line-height: 1.12;
+      letter-spacing: -.02em;
+    }
+
+    .card p {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .card .example {
+      display: block;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(148,163,184,.24);
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    .dark .card .example { color: #fff; }
+
+    .media-card {
+      min-height: 420px;
+      display: grid;
+      align-items: end;
+      padding: 0;
+      color: #fff;
+      background: var(--ink);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .media-card img {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(.78) contrast(1.08);
+      transition: transform .6s ease, filter .6s ease;
+    }
+
+    .media-card:hover img {
+      transform: scale(1.045);
+      filter: brightness(.9) contrast(1.12);
+    }
+
+    .media-card > div {
+      position: relative;
+      z-index: 1;
+      padding: 34px;
+      background: linear-gradient(180deg, transparent, rgba(11,18,32,.86));
+    }
+
+    .media-card::before { display: none; }
+
+    .wide-card { grid-column: span 2; }
+
+    .list-card ul,
+    .faq-list,
+    .number-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .list-card li,
+    .number-list li {
+      display: flex;
+      gap: 12px;
+      padding: 13px 0;
+      border-bottom: 1px solid rgba(148,163,184,.22);
+      color: var(--muted);
+    }
+
+    .list-card li::before {
+      flex: 0 0 auto;
+      color: var(--green-bright);
+      font-weight: 900;
+      content: "✓";
+    }
+
+    .number-list li {
+      counter-increment: step;
+      align-items: flex-start;
+    }
+
+    .number-list li::before {
+      flex: 0 0 42px;
+      color: var(--green-bright);
+      font-size: 24px;
+      font-weight: 900;
+      line-height: 1;
+      content: counter(step, decimal-leading-zero);
+    }
+
+    .note {
+      margin-top: 22px;
+      padding: 22px 24px;
+      border-radius: 16px;
+      color: #102015;
+      background: linear-gradient(135deg, rgba(251,191,36,.95), rgba(245,158,11,.92));
+      box-shadow: 0 22px 46px rgba(245,158,11,.2);
+      font-weight: 800;
+    }
+
+    .mini-cta {
+      margin-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 22px 24px;
+      border-radius: 18px;
+      color: #fff;
+      background:
+        radial-gradient(circle at 88% 18%, rgba(34,197,94,.25), transparent 28%),
+        linear-gradient(135deg, #111827, #1E293B);
+      box-shadow: 0 24px 60px rgba(11,18,32,.18);
+    }
+
+    .dark .mini-cta {
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.1);
+      box-shadow: 0 24px 60px rgba(0,0,0,.24);
+    }
+
+    .mini-cta strong {
+      display: block;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+
+    .mini-cta p {
+      margin: 5px 0 0;
+      color: rgba(255,255,255,.72);
+    }
+
+    .mini-cta a {
+      flex: 0 0 auto;
+      color: #fff;
+      font-weight: 900;
+      text-transform: uppercase;
+      font-size: 13px;
+      border-bottom: 2px solid var(--green-bright);
+    }
+
+    .table-wrap {
+      margin-top: 28px;
+      overflow-x: auto;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.05);
+      box-shadow: 0 24px 70px rgba(0,0,0,.18);
+    }
+
+    table {
+      width: 100%;
+      min-width: 780px;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      padding: 20px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+
+    th {
+      color: #fff;
+      background: rgba(255,255,255,.06);
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+
+    td {
+      color: rgba(255,255,255,.76);
+    }
+
+    td:first-child {
+      color: #fff;
+      font-weight: 900;
+    }
+
+    .warning-block {
+      padding: 36px;
+      border-radius: 22px;
+      background:
+        radial-gradient(circle at 80% 18%, rgba(251,191,36,.22), transparent 30%),
+        linear-gradient(135deg, #0B1220, #1E293B);
+      color: #fff;
+      box-shadow: 0 30px 80px rgba(11,18,32,.22);
+    }
+
+    .warning-block h2 {
+      margin-bottom: 16px;
+      font-family: Sora, Inter, sans-serif;
+      font-size: clamp(34px, 4vw, 66px);
+      line-height: 1;
+      letter-spacing: -.04em;
+    }
+
+    .warning-block p {
+      max-width: 920px;
+      color: rgba(255,255,255,.75);
+      font-size: 18px;
+    }
+
+    .links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .plain-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 42px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(22,163,74,.1);
+      color: var(--green);
+      font-weight: 850;
+      transition: background .2s ease, transform .2s ease;
+    }
+
+    .plain-link:hover {
+      background: rgba(22,163,74,.16);
+      transform: translateY(-1px);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .faq-item summary {
+      padding: 24px 0;
+      cursor: pointer;
+      font-size: 21px;
+      font-weight: 850;
+      list-style: none;
+    }
+
+    .faq-item summary::-webkit-details-marker { display: none; }
+
+    .faq-item p {
+      max-width: 900px;
+      margin-bottom: 26px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .cta-strip {
+      border-radius: 26px;
+      padding: 46px;
+      color: #fff;
+      background:
+        radial-gradient(circle at 78% 20%, rgba(34,197,94,.24), transparent 30%),
+        linear-gradient(135deg, #0B1220, #111827);
+      box-shadow: 0 34px 90px rgba(11,18,32,.25);
+    }
+
+    .cta-strip h2 {
+      max-width: 900px;
+      margin-bottom: 18px;
+      font-family: Sora, Inter, sans-serif;
+      font-size: clamp(34px, 4.5vw, 76px);
+      line-height: .98;
+      letter-spacing: -.045em;
+    }
+
+    .cta-strip p {
+      max-width: 720px;
+      color: rgba(255,255,255,.74);
+      font-size: 19px;
+    }
+
+    footer {
+      padding: 34px 0;
+      color: rgba(255,255,255,.68);
+      background: #070D16;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      align-items: center;
+      font-size: 14px;
+    }
+
+    .footer-inner strong { color: #fff; }
+
+    @media (max-width: 1180px) {
+      .nav { flex-wrap: wrap; padding-bottom: 16px; }
+      .menu { order: 3; width: 100%; justify-content: center; flex-wrap: wrap; }
+      .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .section-title { grid-template-columns: 1fr; gap: 18px; }
+    }
+
+    @media (max-width: 760px) {
+      .container { width: min(100% - 28px, 1440px); }
+      .topbar { position: relative; }
+      .nav { min-height: 82px; gap: 12px; justify-content: center; padding-bottom: 12px; }
+      .logo { width: min(100%, 340px); padding-right: 22px; }
+      .logo::before { right: -24px; }
+      .logo img { width: 292px; }
+      .menu { display: none; }
+      .nav-cta { width: min(100%, 340px); }
+      .guide-hero { min-height: auto; }
+      .hero-inner { padding: 34px 0 36px; }
+      h1 { font-size: clamp(32px, 9vw, 42px); }
+      .hero-lead { font-size: 17px; }
+      section { padding: 60px 0; }
+      .grid-4,
+      .grid-3,
+      .grid-2 { grid-template-columns: 1fr; }
+      .toc-grid { grid-template-columns: 1fr; }
+      .wide-card { grid-column: auto; }
+      .media-card { min-height: 320px; }
+      .mini-cta { display: block; }
+      .mini-cta a { display: inline-flex; margin-top: 16px; }
+      .cta-strip { padding: 30px; border-radius: 20px; }
+      .footer-inner { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="logo" href="index.html#home" aria-label="THERMOVAN s.r.o.">
+        <img src="assets/logo-thermovan-wide.png" alt="THERMOVAN s.r.o.">
+      </a>
+      <nav class="menu" aria-label="Hlavní navigace">
+        <a href="index.html#home">Úvod</a>
+        <a href="index.html#sluzby">Služby</a>
+        <a href="index.html#reference">Reference</a>
+        <a class="is-active" href="informace.html">Průvodce</a>
+        <a href="index.html#poptavka">Poptávka</a>
+        <a href="index.html#kontakt">Kontakt</a>
+      </nav>
+      <a class="nav-cta" href="index.html#poptavka">Nezávazně poptat</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="guide-hero">
+      <div class="container hero-inner">
+        <div class="eyebrow">Praktický průvodce</div>
+        <h1>PUR izolace bez zbytečného zmatku</h1>
+        <p class="hero-lead">Praktický průvodce pro zákazníky, kteří chtějí vědět, kde dává stříkaná PUR pěna smysl, jaký typ pěny zvolit, co ovlivňuje cenu a jak se připravit na realizaci.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="index.html#poptavka">Spočítat orientační cenu</a>
+          <a class="btn btn-ghost" href="#faq">Přejít na časté otázky</a>
+        </div>
+        <p class="hero-hint">Stačí poslat rozměry, lokalitu a pár fotografií prostoru.</p>
+      </div>
+    </section>
+
+    <section class="guide-toc" aria-label="Obsah průvodce">
+      <div class="container">
+        <h2>Co se v průvodci dozvíte</h2>
+        <div class="toc-grid">
+          <a href="#pro-koho">Pro koho je PUR izolace vhodná</a>
+          <a href="#typy-peny">Otevřená vs. uzavřená PUR pěna</a>
+          <a href="#technicke-parametry">Technické parametry a normy</a>
+          <a href="#co-izolujeme">Co lze izolovat</a>
+          <a href="#proc-funguje">Proč PUR pěna funguje</a>
+          <a href="#nedoporucime">Kdy PUR pěnu nedoporučíme</a>
+          <a href="#cena">Co ovlivňuje cenu</a>
+          <a href="#dotace">Dotace a finanční argumentace</a>
+          <a href="#bezpecnost">Bezpečnost a reálné limity</a>
+          <a href="#priprava">Jak připravit prostor</a>
+          <a href="#postup">Jak probíhá realizace</a>
+          <a href="#faq">Časté otázky</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="pro-koho">
+      <div class="container">
+        <div class="section-title">
+          <h2>Izolace pro domy, rekonstrukce i provoz</h2>
+          <p>PUR pěna není jen pro novostavby. Často se používá tam, kde je konstrukce členitá, špatně přístupná nebo kde by desková či rolovaná izolace vytvářela mnoho spojů.</p>
+        </div>
+        <div class="grid-4">
+          <article class="card">
+            <h3>Rodinné domy</h3>
+            <p>Zateplení střech, podkroví, stropů a podlah pro lepší tepelný komfort a nižší tepelné ztráty.</p>
+            <span class="example">Typicky: střechy, podkroví, stropy, podlahy a půdní prostory.</span>
+          </article>
+          <article class="card">
+            <h3>Rekonstrukce</h3>
+            <p>Řešení pro starší objekty, kde bývají nerovnosti, trámy, prostupy a komplikované detaily.</p>
+            <span class="example">Typicky: starší krovy, členité rohy, horší přístup a nepravidelné podklady.</span>
+          </article>
+          <article class="card">
+            <h3>Dodávky a vestavby</h3>
+            <p>Izolace nákladového prostoru pro citlivé zboží, obytné vestavby i pracovní vozy.</p>
+            <span class="example">Typicky: chlazení, převoz citlivého zboží, obytné a pracovní využití.</span>
+          </article>
+          <article class="card">
+            <h3>Technické prostory</h3>
+            <p>Izolace skladů, dílen, garáží, kontejnerů a dalších provozních prostor.</p>
+            <span class="example">Typicky: sklady, dílny, garáže, kontejnery a provozní místnosti.</span>
+          </article>
+        </div>
+        <div class="links-row">
+          <a class="plain-link" href="index.html#sluzby">Zobrazit služby →</a>
+          <a class="plain-link" href="index.html#reference">Prohlédnout reference →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark" id="typy-peny">
+      <div class="container">
+        <div class="section-title">
+          <h2>Jaký typ PUR pěny je vhodný?</h2>
+          <p>Ne každá izolace polyuretanovou pěnou je vhodná pro každý prostor. Při návrhu řešíme typ konstrukce, vlhkostní podmínky, zatížení i způsob používání.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Otevřená PUR pěna</h3>
+            <p>Lehčí pěna vhodná hlavně pro podkroví, střechy, stropy a dutiny. Dobře vyplňuje členité prostory a pomáhá omezit únik tepla.</p>
+          </article>
+          <article class="card">
+            <h3>Uzavřená PUR pěna</h3>
+            <p>Hutnější pěna s vyšší odolností pro místa s většími nároky na pevnost, vlhkostní odolnost nebo technické použití.</p>
+          </article>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Vlastnost</th>
+                <th>Otevřená PUR pěna</th>
+                <th>Uzavřená PUR pěna</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Typické použití</td><td>Podkroví, střechy, stropy, dutiny.</td><td>Dodávky, podlahy, technické prostory a místa s vyšší zátěží.</td></tr>
+              <tr><td>Hmotnost</td><td>Lehčí varianta.</td><td>Hutnější materiál.</td></tr>
+              <tr><td>Odolnost</td><td>Vhodná pro běžné tepelněizolační použití.</td><td>Vyšší pevnost a technická odolnost.</td></tr>
+              <tr><td>Vlhkostní podmínky</td><td>Je nutné správně řešit skladbu konstrukce.</td><td>Vhodnější pro náročnější technické použití.</td></tr>
+              <tr><td>Cena</td><td>Obvykle levnější varianta.</td><td>Obvykle dražší kvůli vyšší hustotě a vlastnostem.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note">Nejdůležitější není vybrat nejdražší pěnu, ale správný typ pro konkrétní prostor.</div>
+        <div class="mini-cta">
+          <div><strong>Nejste si jistí typem pěny?</strong><p>Pošlete nám fotky prostoru a stručný popis využití.</p></div>
+          <a href="index.html#poptavka">Nezávazně poptat</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="technicke-parametry">
+      <div class="container">
+        <div class="section-title">
+          <h2>Technické parametry a normy</h2>
+          <p>U PUR izolace je důležité rozlišovat marketingové tvrzení od technického návrhu. Proto uvádíme orientační fyzikální vlastnosti a normy, které se u stříkaných pěn běžně řeší.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Měkká PUR pěna</h3>
+            <p>Otevřená buněčná struktura, orientační součinitel tepelné vodivosti λ přibližně 0,037 W/(m·K). Je propustnější pro vodní páru a u podkroví je potřeba správně navrhnout skladbu včetně parozábrany.</p>
+            <span class="example">Typicky: krovy, podkroví, stropy a členité dutiny.</span>
+          </article>
+          <article class="card">
+            <h3>Tvrdá PUR pěna</h3>
+            <p>Uzavřená buněčná struktura, orientační λ přibližně 0,022 až 0,026 W/(m·K). Je hutnější, parotěsnější a vhodná pro technicky náročnější použití.</p>
+            <span class="example">Typicky: podlahy, základy, technické prostory a dodávky.</span>
+          </article>
+        </div>
+        <div class="grid-2" style="margin-top: 22px;">
+          <article class="card list-card">
+            <h3>Co posuzujeme před návrhem</h3>
+            <ul>
+              <li>Typ konstrukce a požadovanou tloušťku izolace</li>
+              <li>Vlhkostní režim a odvětrání skladby</li>
+              <li>Přístup k místu realizace a členitost detailů</li>
+              <li>Zatížení, budoucí využití prostoru a požární souvislosti</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Normy a technická odpovědnost</h3>
+            <p>U stříkaných PUR a PIR pěn se v praxi řeší zejména ČSN EN 14315-1 pro stříkané izolační výrobky a ČSN 73 0540-2 pro tepelnou ochranu budov. Konkrétní skladbu je vždy nutné navrhnout podle stavby, ne podle univerzálního sloganu.</p>
+          </article>
+        </div>
+        <div class="note">Technické hodnoty jsou orientační. Přesné parametry se vždy odvíjí od konkrétního systému, tloušťky vrstvy a podmínek aplikace.</div>
+      </div>
+    </section>
+
+    <section id="co-izolujeme">
+      <div class="container">
+        <div class="section-title">
+          <h2>Co lze izolovat PUR pěnou</h2>
+          <p>Stříkaná PUR pěna se hodí pro stavební konstrukce i izolace dodávek. Důležité je správně posoudit prostor a zvolit vhodný typ pěny.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><h3>Izolace podkroví</h3><p>Hodí se u novostaveb i rekonstrukcí, kde je potřeba vyplnit prostor mezi krokvemi, kolem trámů a v členitých detailech. Zákazníci ji často řeší kvůli únikům tepla, přehřívání podkroví nebo přípravě půdní vestavby.</p></article>
+          <article class="card"><h3>Izolace střechy</h3><p>Izolace střechy PUR pěnou pomáhá vytvořit souvislou tepelnou izolaci bez spár. Hodí se zejména tam, kde jsou složité detaily, trámy nebo nepravidelné plochy.</p></article>
+          <article class="card"><h3>Izolace stropu</h3><p>Řešení pro oddělení vytápěných a nevytápěných částí domu. Často se používá u půdních prostor, stropů nad garáží nebo technických částí objektu.</p></article>
+          <article class="card"><h3>Izolace podlahy</h3><p>Vhodná pro konstrukce nad nevytápěným prostorem nebo místa, kde je potřeba nízká hmotnost a souvislá vrstva. U podlah je důležité řešit zatížení a skladbu.</p></article>
+          <article class="card"><h3>Izolace dodávky</h3><p>Izolace dodávky PUR pěnou vyplní členité části karoserie a pomáhá udržet stabilnější podmínky v nákladovém prostoru. Hodí se pro pracovní, chladicí i obytné využití.</p></article>
+          <article class="card"><h3>Garáže, sklady a technické prostory</h3><p>Provozní místnosti, dílny, kontejnery a sklady často vyžadují rychlou aplikaci, odolnější skladbu a praktické řešení detailů.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark" id="proc-funguje">
+      <div class="container">
+        <div class="section-title">
+          <h2>Proč PUR izolace funguje</h2>
+          <p>PUR pěna se nestříhá, neskládá ani nevkládá do konstrukce po dílech. Nanáší se přímo na podklad, kde expanduje a vytvoří souvislou vrstvu.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><h3>Vyplnění detailů</h3><p>Dostane se do rohů, spár, prostupů a míst kolem trámů.</p></article>
+          <article class="card"><h3>Bezešvá vrstva</h3><p>Omezuje zbytečné spoje, které vznikají u deskových nebo rolovaných izolací.</p></article>
+          <article class="card"><h3>Přilnavost k podkladu</h3><p>Při správné přípravě dobře přilne k běžným stavebním podkladům.</p></article>
+          <article class="card"><h3>Rychlé vytvrzení</h3><p>Materiál rychle tuhne a zkracuje dobu realizace.</p></article>
+          <article class="card"><h3>Nízká hmotnost</h3><p>Izolace zbytečně nezatěžuje konstrukci ani dodávku.</p></article>
+          <article class="card"><h3>Méně tepelných mostů</h3><p>Souvislá tepelná izolace bez spár pomáhá omezit problematické detaily.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="nedoporucime">
+      <div class="container">
+        <div class="warning-block">
+          <h2>Kdy PUR pěnu nedoporučíme</h2>
+          <p>PUR pěna není automaticky správná volba pro každou stavbu. Pokud je problém v zatékání, dlouhodobé vlhkosti, špatném větrání nebo nejasné skladbě konstrukce, je potřeba nejdřív řešit příčinu.</p>
+          <div class="grid-3">
+            <article class="card list-card">
+              <h3>Na co dát pozor</h3>
+              <ul>
+                <li>Nevyřešené zatékání</li>
+                <li>Dlouhodobá vlhkost</li>
+                <li>Neznámá skladba střechy</li>
+                <li>Špatně připravený podklad</li>
+                <li>Nevyřešené větrání</li>
+                <li>Konstrukce ve špatném technickém stavu</li>
+              </ul>
+            </article>
+            <article class="card wide-card">
+              <h3>Férové doporučení</h3>
+              <p>Když podle fotek nebo zaměření zjistíme, že PUR izolace není vhodné řešení, řekneme to na rovinu. Cílem není aplikovat pěnu za každou cenu, ale doporučit postup, který dává technicky smysl.</p>
+              <div class="note">Pošlete nám fotky, řekneme vám, jestli PUR pěna dává smysl.</div>
+            </article>
+          </div>
+          <div class="links-row">
+            <a class="plain-link" href="index.html#poptavka">Nezávazně poptat →</a>
+            <a class="plain-link" href="index.html#kontakt">Kontakt →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cena">
+      <div class="container">
+        <div class="section-title">
+          <h2>Co ovlivňuje cenu PUR izolace</h2>
+          <p>Cena PUR izolace se odvíjí hlavně od plochy, tloušťky vrstvy, typu pěny, členitosti prostoru, přípravy podkladu a dostupnosti místa realizace.</p>
+        </div>
+        <div class="grid-4">
+          <article class="card"><h3>Plocha a tloušťka</h3><p>Rozhoduje celková plocha v m² a požadovaná tloušťka izolační vrstvy.</p></article>
+          <article class="card"><h3>Typ pěny</h3><p>Jinou cenu má otevřená a jinou uzavřená buněčná struktura.</p></article>
+          <article class="card"><h3>Členitost prostoru</h3><p>Složitější detaily, trámy, prostupy a omezený přístup ovlivňují náročnost práce.</p></article>
+          <article class="card"><h3>Příprava a lokalita</h3><p>Do ceny vstupuje příprava podkladu, zakrytí okolí i vzdálenost realizace.</p></article>
+        </div>
+        <div class="note">Proto nedává smysl uvádět jednu univerzální cenu za m² bez znalosti zakázky. Stejná plocha může mít jinou cenu podle tloušťky vrstvy, typu pěny, přístupu a členitosti prostoru.</div>
+        <div class="grid-2" style="margin-top: 22px;">
+          <article class="card list-card">
+            <h3>Pro rychlejší nacenění pošlete</h3>
+            <ul>
+              <li>Přibližnou plochu v m²</li>
+              <li>Typ prostoru</li>
+              <li>Lokalitu realizace</li>
+              <li>Několik fotografií</li>
+              <li>Informaci, zda jde o novostavbu nebo rekonstrukci</li>
+              <li>Požadovaný termín</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Proč neuvádíme pevný ceník?</h3>
+            <p>U PUR izolace se cena neodvíjí jen od plochy. Rozhoduje také tloušťka vrstvy, typ pěny, náročnost zakrytí okolí, přístup do prostoru, stav podkladu a vzdálenost realizace. Proto je férovější připravit orientační cenu podle konkrétní situace.</p>
+            <div class="links-row"><a class="plain-link" href="index.html#poptavka">Chci orientační nacenění →</a></div>
+          </article>
+        </div>
+        <div class="mini-cta">
+          <div><strong>Chcete orientační cenu?</strong><p>Stačí rozměry, lokalita a pár fotografií prostoru.</p></div>
+          <a href="index.html#poptavka">Spočítat cenu</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark" id="dotace">
+      <div class="container">
+        <div class="section-title">
+          <h2>Dotace a návratnost izolace</h2>
+          <p>Zateplení PUR pěnou se často řeší nejen kvůli komfortu, ale i kvůli úspoře energií a možnosti využít dotační podporu. Podmínky se mohou měnit, proto je vždy ověřujeme podle aktuální situace.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Nová zelená úsporám Light</h3>
+            <p>Program může u vybraných domácností podporovat zateplení stropu, střechy nebo podlahy. V PDF je uveden orientační rámec roku 2026 včetně možnosti výplaty předem.</p>
+          </article>
+          <article class="card">
+            <h3>Co je potřeba doložit</h3>
+            <p>Obvykle se řeší technický návrh, fotodokumentace před a po realizaci a posouzení podle konkrétního dotačního programu.</p>
+          </article>
+          <article class="card">
+            <h3>Proč se vyplatí ověření</h3>
+            <p>Podpora, limity i požadované tloušťky se mohou měnit. Před slibem dotace je fér ověřit aktuální podmínky a vhodnost konkrétní zakázky.</p>
+          </article>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Oblast</th>
+                <th>Co se posuzuje</th>
+                <th>Co zákazník připraví</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Strop pod půdou</td><td>Tloušťka izolace, skladba stropu, přístup a návaznost na ostatní konstrukce.</td><td>Fotky půdy, přibližnou plochu a informaci o stávající izolaci.</td></tr>
+              <tr><td>Střecha a podkroví</td><td>Stav krovu, odvětrání, parozábrana, požadovaná tloušťka a detail prostupů.</td><td>Fotky krokví, detailů, přístupu a orientační rozměry.</td></tr>
+              <tr><td>Podlaha</td><td>Zatížení, skladba konstrukce, vlhkost a návaznost na další vrstvy.</td><td>Popis skladby, rozměry, fotky a informaci, zda jde o rekonstrukci.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="mini-cta">
+          <div><strong>Chcete vědět, jestli může dávat dotace smysl?</strong><p>Pošlete fotky, lokalitu a stručný popis stavby. Řekneme, co je potřeba ověřit.</p></div>
+          <a href="index.html#poptavka">Ověřit možnost</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="bezpecnost">
+      <div class="container">
+        <div class="section-title">
+          <h2>Bezpečnost a reálné limity PUR pěny</h2>
+          <p>Dobrá komunikace neslibuje zázraky. PUR pěna je silný izolační materiál, ale musí se správně aplikovat, větrat a posuzovat jako součást celé skladby.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Během aplikace</h3>
+            <p>Při nástřiku probíhá chemická reakce. Aplikační pracovníci používají ochranné pomůcky a prostor musí být větraný. Vstup nepovolaných osob se řeší podle použitého systému a pokynů výrobce.</p>
+          </article>
+          <article class="card">
+            <h3>Požární souvislosti</h3>
+            <p>Označení „samozhášivý“ neznamená „nehořlavý“. Požární odolnost se posuzuje u celé konstrukce, často včetně zaklopení a navazujících vrstev.</p>
+          </article>
+          <article class="card">
+            <h3>Akustika</h3>
+            <p>PUR pěna není univerzální akustická izolace. Akustický útlum je vlastností celé skladby stěny nebo stropu, ne samotné pěny.</p>
+          </article>
+        </div>
+        <div class="note">Férový návrh znamená říct nejen výhody, ale i limity. Díky tomu je menší riziko špatného očekávání i reklamací.</div>
+      </div>
+    </section>
+
+    <section class="dark" id="priprava">
+      <div class="container">
+        <div class="section-title">
+          <h2>Co připravit před aplikací</h2>
+          <p>Aby aplikace proběhla rychle a kvalitně, prostor by měl být přístupný, suchý a zbavený volných nečistot.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card list-card">
+            <h3>Příprava stavby</h3>
+            <ul>
+              <li>Zpřístupnit izolovaný prostor</li>
+              <li>Odstranit volné předměty</li>
+              <li>Zajistit suchý podklad</li>
+              <li>Vyřešit zatékání</li>
+              <li>Označit elektroinstalace a prostupy</li>
+              <li>Domluvit, co se má zakrýt</li>
+            </ul>
+          </article>
+          <article class="card list-card">
+            <h3>Příprava dodávky</h3>
+            <ul>
+              <li>Vyklidit nákladový prostor</li>
+              <li>Odstranit volné obložení, pokud je potřeba</li>
+              <li>Vyčistit povrch</li>
+              <li>Vyřešit kabeláž a technické prvky</li>
+              <li>Říct, jestli půjde o chladicí, pracovní nebo obytné využití</li>
+            </ul>
+          </article>
+        </div>
+        <div class="mini-cta">
+          <div><strong>Nejste si jistí přípravou?</strong><p>Poradíme vám, co připravit před realizací.</p></div>
+          <a href="index.html#poptavka">Zeptat se</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="postup">
+      <div class="container">
+        <div class="section-title">
+          <h2>Jak probíhá realizace</h2>
+          <p>Praktický postup bez zbytečných složitostí. Od první poptávky po předání hotové izolace.</p>
+        </div>
+        <ol class="number-list grid-3">
+          <li><div><strong>Poptávka</strong><br>Pošlete rozměry, lokalitu, typ prostoru a fotografie.</div></li>
+          <li><div><strong>Konzultace</strong><br>Řekneme, zda je PUR pěna vhodná a jaký typ pěny dává smysl.</div></li>
+          <li><div><strong>Zaměření</strong><br>U složitějších zakázek ověříme přístup, stav podkladu a technické detaily.</div></li>
+          <li><div><strong>Cenová nabídka</strong><br>Připravíme cenu podle rozsahu, typu materiálu a náročnosti práce.</div></li>
+          <li><div><strong>Realizace</strong><br>Zakryjeme citlivá místa, připravíme prostor a provedeme nástřik.</div></li>
+          <li><div><strong>Předání</strong><br>Zkontrolujeme provedení, uklidíme pracovní prostor a předáme hotovou izolaci.</div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="dark" id="chyby">
+      <div class="container">
+        <div class="section-title">
+          <h2>Nejčastější chyby při výběru PUR izolace</h2>
+          <p>Praktické věci, které se vyplatí řešit předem. Ušetří čas, peníze i případné technické komplikace.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><h3>Výběr jen podle nejnižší ceny</h3><p>Nejnižší cena nemusí znamenat správný typ pěny, dostatečnou tloušťku ani kvalitní provedení detailů.</p></article>
+          <article class="card"><h3>Nevhodný typ pěny</h3><p>Jiná pěna se hodí do podkroví a jiná do dodávky nebo technického prostoru.</p></article>
+          <article class="card"><h3>Neřešená vlhkost</h3><p>Izolace nemá zakrýt problém, který je potřeba nejdřív opravit.</p></article>
+          <article class="card"><h3>Špatně připravený prostor</h3><p>Nepřístupný, vlhký nebo znečištěný podklad může komplikovat realizaci.</p></article>
+          <article class="card"><h3>Málo informací v poptávce</h3><p>Bez rozměrů a fotografií nelze rozumně odhadnout cenu ani vhodný postup.</p></article>
+          <article class="card"><h3>Chybějící technické posouzení</h3><p>U složitějších zakázek je dobré řešit skladbu, větrání, přístup a detaily předem.</p></article>
+        </div>
+        <div class="mini-cta">
+          <div><strong>Nechte si doporučit správné řešení.</strong><p>Pošlete pár fotek a popis prostoru. Ozveme se s návrhem postupu.</p></div>
+          <a href="index.html#poptavka">Poslat poptávku</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark" id="duvera">
+      <div class="container">
+        <div class="section-title">
+          <h2>Na čem si zakládáme</h2>
+          <p>Nejde jen o nástřik pěny. Důležité je správně posoudit prostor, doporučit vhodné řešení a provést detaily čistě.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><h3>Férové doporučení</h3><p>Doporučíme vhodné řešení, ne nejdražší variantu.</p></article>
+          <article class="card"><h3>Ověřené materiály</h3><p>Pracujeme s materiály určenými pro konkrétní typ použití.</p></article>
+          <article class="card"><h3>Technické detaily</h3><p>Řešíme prostupy, členité části konstrukce i ochranu okolí.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-title">
+          <h2>Časté otázky</h2>
+          <p>Krátké odpovědi na věci, které zákazníci řeší před poptávkou.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open><summary>Jak rychle probíhá aplikace PUR pěny?</summary><p>Menší zakázky lze často provést během jednoho dne. Přesný čas závisí na ploše, členitosti prostoru a přípravě podkladu.</p></details>
+          <details class="faq-item"><summary>Je PUR pěna vhodná do staršího domu?</summary><p>Ano, ale vždy záleží na stavu konstrukce. Před realizací je důležité posoudit vlhkost, větrání a skladbu střechy nebo stropu.</p></details>
+          <details class="faq-item"><summary>Kolik stojí izolace PUR pěnou?</summary><p>Cena se počítá podle plochy, tloušťky, typu pěny a náročnosti aplikace. Nejrychlejší je poslat rozměry a fotografie.</p></details>
+          <details class="faq-item"><summary>Jaký je rozdíl mezi otevřenou a uzavřenou PUR pěnou?</summary><p>Otevřená pěna je lehčí a používá se hlavně u střech, podkroví a stropů. Uzavřená pěna je tužší, odolnější a vhodná pro technicky náročnější použití nebo izolace dodávek.</p></details>
+          <details class="faq-item"><summary>Jaké fotografie mám poslat pro nacenění?</summary><p>Pošlete celkový pohled na prostor, detail konstrukce, místo přístupu a případné problematické detaily.</p></details>
+          <details class="faq-item"><summary>Je potřeba prostor předem vyklidit?</summary><p>Ano, prostor musí být přístupný. U staveb stačí odstranit volné věci, u dodávky vyklidit nákladový prostor.</p></details>
+          <details class="faq-item"><summary>Jak dlouho po aplikaci se dá prostor používat?</summary><p>Záleží na typu aplikace a větrání. Orientační doporučení sdělíme podle konkrétní zakázky.</p></details>
+          <details class="faq-item"><summary>Je PUR pěna vhodná pro obytnou dodávku?</summary><p>Ano, může dávat smysl i u obytných vestaveb. Je ale důležité řešit skladbu, kabeláž, větrání a budoucí využití vozu.</p></details>
+          <details class="faq-item"><summary>Lze aplikovat PUR pěnu v zimě?</summary><p>V některých případech ano, ale záleží na teplotě, podkladu, vlhkosti a konkrétním materiálu.</p></details>
+          <details class="faq-item"><summary>Musí být podklad suchý?</summary><p>Ano. Suchý a čistý podklad je důležitý pro kvalitní aplikaci a přilnavost.</p></details>
+          <details class="faq-item"><summary>Co když nevím, jaký typ pěny potřebuji?</summary><p>To je běžné. Podle fotek, popisu a využití prostoru doporučíme vhodný typ pěny.</p></details>
+          <details class="faq-item"><summary>Přijedete se na prostor podívat?</summary><p>U větších nebo složitějších zakázek ano. U jednodušších zakázek často stačí fotky a rozměry pro orientační nacenění.</p></details>
+          <details class="faq-item"><summary>Dáváte na práci záruku?</summary><p>Ano, na provedenou práci poskytujeme záruku. Konkrétní podmínky závisí na typu realizace a použitém systému.</p></details>
+          <details class="faq-item"><summary>Jak poznám, že je cena férová?</summary><p>Férová nabídka by měla vycházet z plochy, tloušťky, typu pěny, přípravy a náročnosti práce, ne jen z jedné univerzální ceny za m².</p></details>
+          <details class="faq-item"><summary>Jaké technické parametry jsou u PUR pěny důležité?</summary><p>Nejdůležitější je typ buněčné struktury, součinitel tepelné vodivosti λ, objemová hmotnost, tloušťka vrstvy, vlhkostní režim konstrukce a návaznost na parozábranu nebo další vrstvy.</p></details>
+          <details class="faq-item"><summary>Může se na PUR izolaci vztahovat dotace?</summary><p>U některých stavebních izolací může dávat smysl ověřit dotační programy, například Novou zelenou úsporám Light. Podmínky se ale mění, proto je vždy nutné ověřit aktuální pravidla pro konkrétní domácnost a konstrukci.</p></details>
+          <details class="faq-item"><summary>Je PUR pěna nehořlavá?</summary><p>Ne. Některé systémy mohou být samozhášivé, ale to neznamená nehořlavé. Požární odolnost se posuzuje u celé konstrukce, včetně navazujících vrstev a zaklopení.</p></details>
+          <details class="faq-item"><summary>Je prostor během aplikace bezpečný pro běžný pohyb?</summary><p>Během aplikace do prostoru nepatří nepovolané osoby. Je potřeba dodržet větrání a pokyny výrobce použitého systému. Po vytvrzení se prostor používá podle konkrétního doporučení k realizaci.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta-strip">
+          <h2>Chcete zjistit, jestli je PUR pěna vhodná právě pro vás?</h2>
+          <p>Pošlete nám fotky prostoru a základní rozměry. Řekneme vám, jaké řešení dává smysl a připravíme orientační cenu.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="index.html#poptavka">Chci nezávaznou nabídku</a>
+            <a class="btn btn-ghost" href="index.html#reference">Prohlédnout reference</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>THERMOVAN s.r.o.</strong><br>Izolace staveb a dodávek polyuretanovou pěnou</div>
+      <div><a href="tel:+420703426566">+420 703 426 566</a> · <a href="mailto:info@thermovan.cz">info@thermovan.cz</a></div>
+    </div>
+  </footer>
+</body>
+</html>

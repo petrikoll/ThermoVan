@@ -1,0 +1,135 @@
+{
+  "seo": {
+    "title": "Stříkaná PUR izolace staveb a dodávek | ThermoVan s.r.o.",
+    "description": "Profesionální izolace staveb a dodávek PUR pěnou. Souvislá vrstva bez tepelných mostů, technické posouzení, orientační cena a nezávazná poptávka."
+  },
+  "hero": {
+    "titleLine1": "Zateplujte chytře a levně.",
+    "titleLine2": "Bez tepelných mostů a kompromisů.",
+    "subtitle": "„Stříkaná PUR izolace pro střechy, podkroví, podlahy, technické prostory a dodávky. Souvislá vrstva bez spár, rychlá aplikace a řešení navržené podle konkrétní stavby nebo vozu.“",
+    "primaryCta": "Spočítat cenu izolace",
+    "phone": "+420 703 426 566",
+    "image": "assets/references/hero-chatgpt-image-8-6-2026-02-10-00-1780878553.png",
+    "supportText": "Pošlete rozměry, lokalitu a několik fotografií prostoru.",
+    "benefits": [
+      "Úspora energií",
+      "Rychlá realizace",
+      "Bezešvá vrstva"
+    ]
+  },
+  "benefits": [
+    {
+      "title": "Polyuretanová pěna",
+      "text": "„Stříkaná PUR izolace pro střechy, podkroví, podlahy, technické prostory a dodávky. Souvislá vrstva bez spár, rychlá aplikace a řešení navržené podle konkrétní stavby nebo vozu.“"
+    },
+    {
+      "title": "Izolace staveb",
+      "text": "Střechy, podkroví, stropy, podlahy, základy a další konstrukce."
+    },
+    {
+      "title": "Izolace dodávek, přívěsů a dalších vozů",
+      "text": "Izolace nákladových prostor pro chlazení, mrazení i běžné využití."
+    },
+    {
+      "title": "Kvalita a záruka",
+      "text": "Používáme certifikované materiály a ručíme za provedenou práci."
+    }
+  ],
+  "services": [
+    {
+      "title": "Izolace staveb",
+      "text": "PUR izolace střech, podkroví, stropů, podlah a dalších částí staveb. Souvislá vrstva pomáhá snížit tepelné ztráty.",
+      "image": "assets/references/sluzba-st-1780880977.png"
+    },
+    {
+      "title": "Izolace dodávek",
+      "text": "Izolace nákladových prostor pro chlazené, mražené i citlivé zboží. Lehká úprava vhodná pro profesionální provoz.",
+      "image": "assets/references/sluzba-chatgpt-image-8-6-2026-02-10-00-1780881016.png"
+    }
+  ],
+  "serviceBenefits": [
+    "Souvislá tepelná izolace bez zbytečných spár",
+    "Rychlá aplikace přímo na podklad",
+    "Vhodná pro členité detaily, krovy i prostupy",
+    "Možnost návrhu otevřené nebo uzavřené PUR pěny",
+    "Technické posouzení podle konkrétní stavby nebo dodávky"
+  ],
+  "pur": {
+    "title": "PUR izolace, která funguje",
+    "text": "PUR pěna se nanáší přímo na podklad, kde expanduje a vytvoří souvislou izolační vrstvu. Typ pěny volíme podle konstrukce, vlhkostních podmínek a budoucího zatížení.",
+    "arguments": [
+      "Bez tepelných mostů",
+      "Dlouhá životnost",
+      "Nízká hmotnost",
+      "Pro rekonstrukce i novostavby",
+      "Rychlá aplikace"
+    ]
+  },
+  "process": [
+    {
+      "title": "Poptávka",
+      "text": "Pošlete kontakt a základní popis."
+    },
+    {
+      "title": "Konzultace",
+      "text": "Doporučíme vhodný postup."
+    },
+    {
+      "title": "Zaměření",
+      "text": "Ověříme rozsah a přístup."
+    },
+    {
+      "title": "Cenová nabídka",
+      "text": "Připravíme nezávaznou cenu."
+    },
+    {
+      "title": "Realizace",
+      "text": "Provedeme aplikaci PUR pěny."
+    },
+    {
+      "title": "Předání",
+      "text": "Zkontrolujeme hotovou práci."
+    }
+  ],
+  "references": [
+    {
+      "type": "Podkroví",
+      "title": "Izolace podkroví",
+      "location": "ČR",
+      "description": "Stříkaná izolace v členité konstrukci krovu",
+      "image": "assets/references/reference-1-po-1780888232.png"
+    },
+    {
+      "type": "Podlaha",
+      "title": "Izolace podlahy",
+      "location": "ČR",
+      "description": "Souvislá tepelná izolace podlahy tvrdou PUR pěnou",
+      "image": "assets/references/reference-2-pozad-1780881302.jpg"
+    },
+    {
+      "type": "Dodávka",
+      "title": "Izolace dodávky",
+      "location": "Brno",
+      "description": "Ukázka nástřiku a zaklopení",
+      "image": "assets/references/reference-3-d1-1780881366.png"
+    },
+    {
+      "type": "Výsledek",
+      "title": "Izolace základů staveb",
+      "location": "ČR",
+      "description": "Dokončená izolační vrstva bez viditelných mezer",
+      "image": "assets/references/reference-4-zzz-1780892938.png"
+    }
+  ],
+  "contact": {
+    "company": "THERMOVAN s.r.o.",
+    "phone": "+420 703 426 566",
+    "email": "info@thermovan.cz",
+    "area": "Česká republika",
+    "ico": "19485236",
+    "dic": "CZ19485236",
+    "facebook": "#",
+    "instagram": "#"
+  },
+  "serviceBenefitsTitle": "Proč zvolit stříkanou PUR izolaci"
+}

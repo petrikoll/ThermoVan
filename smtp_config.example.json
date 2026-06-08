@@ -1,0 +1,9 @@
+{
+  "host": "smtp.vasedomena.cz",
+  "port": 587,
+  "starttls": true,
+  "username": "info@thermovan.cz",
+  "password": "SEM_DOPLNIT_HESLO_NEBO_APP_PASSWORD",
+  "from_email": "info@thermovan.cz",
+  "to_email": "info@thermovan.cz"
+}

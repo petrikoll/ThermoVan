@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>THERMOVAN editor obsahu</title>
+  <style>
+    :root {
+      --ink: #101820;
+      --muted: #65717d;
+      --line: #dfe6ec;
+      --soft: #f6f8fa;
+      --orange: #22C55E;
+      --green-soft: #F0FDF4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--soft);
+      line-height: 1.5;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      padding: 18px 24px;
+      background: rgba(255,255,255,.94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(14px);
+    }
+    .top {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { margin-bottom: 3px; font-size: 24px; }
+    .top p { margin-bottom: 0; color: var(--muted); }
+    main {
+      max-width: 1180px;
+      margin: 26px auto 60px;
+      padding: 0 20px;
+      display: grid;
+      gap: 18px;
+    }
+    section {
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+      box-shadow: 0 10px 28px rgba(16,24,32,.05);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: #33404c;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+    input, textarea, select {
+      width: 100%;
+      min-height: 42px;
+      padding: 10px 11px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      font: inherit;
+    }
+    textarea { min-height: 96px; resize: vertical; }
+    .full { grid-column: 1 / -1; }
+    .list {
+      display: grid;
+      gap: 12px;
+    }
+    .item {
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--green-soft);
+    }
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .item-head h3 { margin: 0; font-size: 17px; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    button, .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 10px 15px;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      color: white;
+      background: var(--orange);
+      font-weight: 800;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    button.secondary, .button.secondary {
+      color: var(--ink);
+      background: white;
+      border-color: var(--line);
+    }
+    button.danger {
+      color: #9f1239;
+      background: #fff1f2;
+      border-color: #fecdd3;
+    }
+    .preview {
+      width: 100%;
+      max-width: 220px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      background: #eef2f5;
+    }
+    .preview.is-large {
+      max-width: 360px;
+      height: 190px;
+    }
+    .help {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .image-box {
+      display: grid;
+      grid-template-columns: minmax(180px, 280px) 1fr;
+      gap: 18px;
+      align-items: start;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+    }
+    .image-info h3 {
+      margin-bottom: 6px;
+      font-size: 18px;
+    }
+    .image-info p {
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .guide-card {
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--green-soft);
+    }
+    .guide-card strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+    .guide-card span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .upload-field {
+      display: inline-block;
+      width: auto;
+      min-height: 0;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+    }
+    details.path-details {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    details.path-details summary {
+      cursor: pointer;
+      font-weight: 800;
+    }
+    details.path-details input {
+      margin-top: 8px;
+      font-size: 13px;
+    }
+    .status {
+      display: none;
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 20;
+      max-width: min(420px, calc(100vw - 36px));
+      padding: 11px 12px;
+      border-radius: 6px;
+      color: #116546;
+      background: #e8f7ef;
+      font-weight: 700;
+      box-shadow: 0 14px 35px rgba(16,24,32,.16);
+    }
+    .status.is-error {
+      color: #9f1239;
+      background: #fff1f2;
+    }
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: 1fr; }
+      .guide-grid { grid-template-columns: 1fr; }
+      .image-box { grid-template-columns: 1fr; }
+      .top { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top">
+      <div>
+        <h1>THERMOVAN editor obsahu</h1>
+        <p>Upravuje `content.json` a ukládá fotky do `assets/references/`.</p>
+      </div>
+      <div class="actions">
+        <a class="button secondary" href="/" target="_blank">Otevřít web</a>
+        <button type="button" id="saveTop">Uložit změny</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="status" id="status"></div>
+
+    <section>
+      <h2>Orientace ve fotkach</h2>
+      <p class="help">Fotky jsou rozdelene podle toho, kde se zobrazuji na webu. Normalne nemusis resit technickou cestu k souboru.</p>
+      <div class="guide-grid">
+        <div class="guide-card">
+          <strong>1. Hlavni fotka webu</strong>
+          <span>Velky obrazek v uvodni sekci nahore.</span>
+        </div>
+        <div class="guide-card">
+          <strong>2. Fotky sluzeb</strong>
+          <span>Tri karty v sekci Co pro vas izolujeme.</span>
+        </div>
+        <div class="guide-card">
+          <strong>3. Fotky referenci</strong>
+          <span>Fotogalerie realizaci v sekci Reference.</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Hlavni fotka a uvodni text</h2>
+      <div class="grid">
+        <div class="full">
+          <label for="seoTitle">Meta title</label>
+          <input id="seoTitle">
+        </div>
+        <div class="full">
+          <label for="seoDescription">Meta description</label>
+          <textarea id="seoDescription"></textarea>
+        </div>
+        <div>
+          <label for="heroTitle1">Nadpis 1. řádek</label>
+          <input id="heroTitle1">
+        </div>
+        <div>
+          <label for="heroTitle2">Nadpis 2. řádek</label>
+          <input id="heroTitle2">
+        </div>
+        <div class="full">
+          <label for="heroSubtitle">Podtitulek</label>
+          <textarea id="heroSubtitle"></textarea>
+        </div>
+        <div class="full">
+          <label for="heroSupport">Podpůrný text</label>
+          <textarea id="heroSupport"></textarea>
+        </div>
+        <div class="full">
+          <label for="heroBenefits">Krátké benefity pod tlačítky, každý na nový řádek</label>
+          <textarea id="heroBenefits"></textarea>
+        </div>
+        <div>
+          <label for="heroCta">Text hlavního tlačítka</label>
+          <input id="heroCta">
+        </div>
+        <div>
+          <label for="heroPhone">Telefon v hero sekci</label>
+          <input id="heroPhone">
+        </div>
+        <div class="full">
+          <div class="image-box">
+            <img class="preview is-large" id="heroPreview" src="/assets/hero-thermovan.png" alt="">
+            <div class="image-info">
+              <h3>Hlavni fotka webu</h3>
+              <p>Zobrazuje se nahore v uvodni hero sekci za hlavnim nadpisem.</p>
+              <label for="heroUpload">Nahrat novou hlavni fotku</label>
+              <input class="upload-field" id="heroUpload" type="file" accept="image/*">
+              <details class="path-details">
+                <summary>Technicka cesta k souboru</summary>
+                <input id="heroImage">
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Kontakt</h2>
+      <div class="grid">
+        <div><label for="company">Firma</label><input id="company"></div>
+        <div><label for="phone">Telefon</label><input id="phone"></div>
+        <div><label for="email">E-mail</label><input id="email"></div>
+        <div><label for="area">Působnost</label><input id="area"></div>
+        <div><label for="ico">IČO</label><input id="ico"></div>
+        <div><label for="dic">DIČ</label><input id="dic"></div>
+        <div><label for="facebook">Facebook URL</label><input id="facebook"></div>
+        <div><label for="instagram">Instagram URL</label><input id="instagram"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="item-head">
+        <h2>Hlavní benefity</h2>
+      </div>
+      <div class="list" id="benefits"></div>
+    </section>
+
+    <section>
+      <div class="item-head">
+        <h2>Fotky a texty sluzeb - Co pro vas izolujeme</h2>
+      </div>
+      <div class="list" id="services"></div>
+      <div style="margin-top:14px;">
+        <label for="serviceBenefitsTitle">Nadpis pravého seznamu benefitů</label>
+        <input id="serviceBenefitsTitle">
+      </div>
+      <div style="margin-top:14px;">
+        <label for="serviceBenefits">Boční výhody u služeb, každá na nový řádek</label>
+        <textarea id="serviceBenefits"></textarea>
+      </div>
+    </section>
+
+    <section>
+      <h2>Proč PUR pěna</h2>
+      <div class="grid">
+        <div class="full"><label for="purTitle">Nadpis</label><input id="purTitle"></div>
+        <div class="full"><label for="purText">Text</label><textarea id="purText"></textarea></div>
+        <div class="full"><label for="purArguments">Argumenty, každý na nový řádek</label><textarea id="purArguments"></textarea></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="item-head">
+        <h2>Jak probíhá realizace</h2>
+      </div>
+      <div class="list" id="process"></div>
+    </section>
+
+    <section>
+      <div class="item-head">
+        <h2>Fotky a texty referenci</h2>
+        <button type="button" class="secondary" id="addReference">Přidat referenci</button>
+      </div>
+      <div class="list" id="references"></div>
+    </section>
+
+    <section>
+      <div class="actions">
+        <button type="button" id="saveBottom">Uložit změny</button>
+        <a class="button secondary" href="/" target="_blank">Zkontrolovat web</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let content = null;
+
+    const $ = id => document.getElementById(id);
+
+    function showStatus(message, isError = false) {
+      const status = $('status');
+      status.textContent = message;
+      status.classList.toggle('is-error', isError);
+      status.style.display = 'block';
+      clearTimeout(showStatus.timer);
+      showStatus.timer = setTimeout(() => {
+        status.style.display = 'none';
+      }, 4200);
+    }
+
+    async function api(path, options = {}) {
+      const response = await fetch(path, options);
+      const data = await response.json();
+      if (!response.ok || data.ok === false) throw new Error(data.error || 'Operace se nepovedla.');
+      return data;
+    }
+
+    function setField(id, value) {
+      $(id).value = value || '';
+    }
+
+    function getField(id) {
+      return $(id).value.trim();
+    }
+
+    function renderServices() {
+      const servicePlaces = [
+        'Karta 1 v sekci Co pro vas izolujeme',
+        'Karta 2 v sekci Co pro vas izolujeme',
+        'Karta 3 v sekci Co pro vas izolujeme'
+      ];
+      $('services').innerHTML = content.services.map((service, index) => `
+        <div class="item">
+          <div class="item-head"><h3>${escapeHtml(service.title || 'Sluzba ' + (index + 1))}</h3></div>
+          <div class="image-box full">
+            <img class="preview is-large" src="/${escapeAttr(service.image || 'assets/hero-thermovan.png')}" alt="">
+            <div class="image-info">
+              <h3>${servicePlaces[index] || 'Karta sluzby'}</h3>
+              <p>Tato fotka se zobrazuje nahore v karte sluzby na hlavni strance.</p>
+              <label>Nahrat fotku pro tuto kartu</label>
+              <input class="upload-field" type="file" accept="image/*" data-upload-service="${index}">
+              <details class="path-details">
+                <summary>Technicka cesta k souboru</summary>
+                <input data-service="${index}" data-field="image" value="${escapeAttr(service.image || '')}">
+              </details>
+            </div>
+          </div>
+          <div class="grid" style="margin-top:14px;">
+            <div><label>Nazev sluzby</label><input data-service="${index}" data-field="title" value="${escapeAttr(service.title)}"></div>
+            <div class="full"><label>Text sluzby</label><textarea data-service="${index}" data-field="text">${escapeHtml(service.text)}</textarea></div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderBenefits() {
+      $('benefits').innerHTML = content.benefits.map((benefit, index) => `
+        <div class="item">
+          <div class="item-head"><h3>Benefit ${index + 1}</h3></div>
+          <div class="grid">
+            <div><label>Název</label><input data-benefit="${index}" data-field="title" value="${escapeAttr(benefit.title)}"></div>
+            <div class="full"><label>Text</label><textarea data-benefit="${index}" data-field="text">${escapeHtml(benefit.text)}</textarea></div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderProcess() {
+      $('process').innerHTML = content.process.map((step, index) => `
+        <div class="item">
+          <div class="item-head"><h3>Krok ${index + 1}</h3></div>
+          <div class="grid">
+            <div><label>Název</label><input data-process="${index}" data-field="title" value="${escapeAttr(step.title)}"></div>
+            <div class="full"><label>Text</label><textarea data-process="${index}" data-field="text">${escapeHtml(step.text)}</textarea></div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderReferences() {
+      $('references').innerHTML = content.references.map((reference, index) => `
+        <div class="item">
+          <div class="item-head">
+            <h3>Reference ${index + 1}: ${escapeHtml(reference.title || reference.type || 'realizace')}</h3>
+            <button type="button" class="danger" data-remove-reference="${index}">Smazat</button>
+          </div>
+          <div class="image-box full">
+            <img class="preview is-large" src="/${escapeAttr(reference.image || 'assets/hero-thermovan.png')}" alt="">
+            <div class="image-info">
+              <h3>Fotka ve fotogalerii referenci</h3>
+              <p>Zobrazuje se v sekci Reference. Po kliknuti na webu se otevre zvetsena.</p>
+              <label>Nahrat fotku pro tuto referenci</label>
+              <input class="upload-field" type="file" accept="image/*" data-upload-reference="${index}">
+              <details class="path-details">
+                <summary>Technicka cesta k souboru</summary>
+                <input data-reference="${index}" data-field="image" value="${escapeAttr(reference.image)}">
+              </details>
+            </div>
+          </div>
+          <div class="grid" style="margin-top:14px;">
+            <div><label>Typ realizace</label><input data-reference="${index}" data-field="type" value="${escapeAttr(reference.type)}"></div>
+            <div><label>Nazev reference</label><input data-reference="${index}" data-field="title" value="${escapeAttr(reference.title)}"></div>
+            <div><label>Lokalita</label><input data-reference="${index}" data-field="location" value="${escapeAttr(reference.location)}"></div>
+            <div class="full"><label>Popis</label><textarea data-reference="${index}" data-field="description">${escapeHtml(reference.description)}</textarea></div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function escapeHtml(value) {
+      return String(value || '').replace(/[&<>"']/g, char => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#039;'
+      }[char]));
+    }
+
+    function escapeAttr(value) {
+      return escapeHtml(value).replace(/`/g, '&#096;');
+    }
+
+    function fillForm() {
+      setField('seoTitle', content.seo?.title);
+      setField('seoDescription', content.seo?.description);
+      setField('heroTitle1', content.hero?.titleLine1);
+      setField('heroTitle2', content.hero?.titleLine2);
+      setField('heroSubtitle', content.hero?.subtitle);
+      setField('heroSupport', content.hero?.supportText);
+      setField('heroBenefits', (content.hero?.benefits || []).join('\n'));
+      setField('heroCta', content.hero?.primaryCta);
+      setField('heroPhone', content.hero?.phone);
+      setField('heroImage', content.hero?.image || 'assets/hero-thermovan.png');
+      $('heroPreview').src = '/' + (content.hero?.image || 'assets/hero-thermovan.png');
+      setField('company', content.contact?.company);
+      setField('phone', content.contact?.phone);
+      setField('email', content.contact?.email);
+      setField('area', content.contact?.area);
+      setField('ico', content.contact?.ico);
+      setField('dic', content.contact?.dic);
+      setField('facebook', content.contact?.facebook);
+      setField('instagram', content.contact?.instagram);
+      setField('serviceBenefitsTitle', content.serviceBenefitsTitle);
+      setField('serviceBenefits', (content.serviceBenefits || []).join('\n'));
+      setField('purTitle', content.pur?.title);
+      setField('purText', content.pur?.text);
+      setField('purArguments', (content.pur?.arguments || []).join('\n'));
+      renderBenefits();
+      renderServices();
+      renderProcess();
+      renderReferences();
+    }
+
+    function collectForm() {
+      content.seo = content.seo || {};
+      content.hero = content.hero || {};
+      content.contact = content.contact || {};
+      content.seo.title = getField('seoTitle');
+      content.seo.description = getField('seoDescription');
+      content.hero.titleLine1 = getField('heroTitle1');
+      content.hero.titleLine2 = getField('heroTitle2');
+      content.hero.subtitle = getField('heroSubtitle');
+      content.hero.supportText = getField('heroSupport');
+      content.hero.benefits = getField('heroBenefits').split('\n').map(item => item.trim()).filter(Boolean);
+      content.hero.primaryCta = getField('heroCta');
+      content.hero.phone = getField('heroPhone');
+      content.hero.image = getField('heroImage') || 'assets/hero-thermovan.png';
+      content.contact.company = getField('company');
+      content.contact.phone = getField('phone');
+      content.contact.email = getField('email');
+      content.contact.area = getField('area');
+      content.contact.ico = getField('ico');
+      content.contact.dic = getField('dic');
+      content.contact.facebook = getField('facebook');
+      content.contact.instagram = getField('instagram');
+      content.serviceBenefitsTitle = getField('serviceBenefitsTitle');
+      content.serviceBenefits = getField('serviceBenefits').split('\n').map(item => item.trim()).filter(Boolean);
+      content.pur = content.pur || {};
+      content.pur.title = getField('purTitle');
+      content.pur.text = getField('purText');
+      content.pur.arguments = getField('purArguments').split('\n').map(item => item.trim()).filter(Boolean);
+
+      document.querySelectorAll('[data-benefit]').forEach(field => {
+        content.benefits[Number(field.dataset.benefit)][field.dataset.field] = field.value.trim();
+      });
+      document.querySelectorAll('[data-service]').forEach(field => {
+        content.services[Number(field.dataset.service)][field.dataset.field] = field.value.trim();
+      });
+      document.querySelectorAll('[data-process]').forEach(field => {
+        content.process[Number(field.dataset.process)][field.dataset.field] = field.value.trim();
+      });
+      document.querySelectorAll('[data-reference]').forEach(field => {
+        content.references[Number(field.dataset.reference)][field.dataset.field] = field.value.trim();
+      });
+    }
+
+    async function save() {
+      collectForm();
+      await api('/api/content', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(content)
+      });
+      showStatus('Změny jsou uložené. Web si načte nový content.json.');
+    }
+
+    async function uploadReference(index, file) {
+      const dataUrl = await new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+      const result = await api('/api/upload', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ filename: `reference-${index + 1}-${file.name}`, dataUrl })
+      });
+      content.references[index].image = result.path;
+      renderReferences();
+      await save();
+      showStatus('Fotografie je nahraná. Nezapomeňte uložit změny.');
+    }
+
+    async function uploadService(index, file) {
+      const dataUrl = await new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+      const result = await api('/api/upload', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ filename: `sluzba-${index + 1}-${file.name}`, dataUrl })
+      });
+      content.services[index].image = result.path;
+      renderServices();
+      await save();
+      showStatus('Fotografie sluzby je nahrana a ulozena.');
+    }
+
+    async function uploadHero(file) {
+      const dataUrl = await new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+      const result = await api('/api/upload', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ filename: 'hlavni-fotka-' + file.name, dataUrl })
+      });
+      content.hero = content.hero || {};
+      content.hero.image = result.path;
+      setField('heroImage', result.path);
+      $('heroPreview').src = '/' + result.path;
+      await save();
+      showStatus('Hlavní fotka je nahraná. Nezapomeňte uložit změny.');
+    }
+
+    async function load() {
+      content = await api('/api/content');
+      fillForm();
+    }
+
+    document.addEventListener('input', event => {
+      if (event.target.matches('[data-benefit], [data-service], [data-process], [data-reference]')) collectForm();
+      if (event.target.id === 'heroImage') {
+        $('heroPreview').src = '/' + event.target.value.trim();
+      }
+    });
+
+    document.addEventListener('change', event => {
+      const index = event.target.dataset.uploadReference;
+      if (index !== undefined && event.target.files[0]) {
+        uploadReference(Number(index), event.target.files[0]).catch(error => showStatus(error.message, true));
+      }
+      const serviceIndex = event.target.dataset.uploadService;
+      if (serviceIndex !== undefined && event.target.files[0]) {
+        uploadService(Number(serviceIndex), event.target.files[0]).catch(error => showStatus(error.message, true));
+      }
+      if (event.target.id === 'heroUpload' && event.target.files[0]) {
+        uploadHero(event.target.files[0]).catch(error => showStatus(error.message, true));
+      }
+    });
+
+    document.addEventListener('click', event => {
+      const removeIndex = event.target.dataset.removeReference;
+      if (removeIndex !== undefined) {
+        content.references.splice(Number(removeIndex), 1);
+        renderReferences();
+      }
+    });
+
+    $('addReference').addEventListener('click', () => {
+      content.references.push({
+        type: 'Nová reference',
+        title: 'Název realizace',
+        location: 'Lokalita',
+        description: 'Stručný popis realizace.',
+        image: 'assets/hero-thermovan.png'
+      });
+      renderReferences();
+    });
+
+    $('saveTop').addEventListener('click', () => save().catch(error => showStatus(error.message, true)));
+    $('saveBottom').addEventListener('click', () => save().catch(error => showStatus(error.message, true)));
+
+    load().catch(error => showStatus(error.message, true));
+  </script>
+</body>
+</html>

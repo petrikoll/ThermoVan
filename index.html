@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Izolace polyuretanovou pěnou | Stavební izolace a izolace dodávek</title>
-  <meta name="description" content="Provádíme izolace staveb a dodávek polyuretanovou pěnou. Rychlá realizace, souvislá izolační vrstva bez tepelných mostů, nezávazná poptávka zdarma.">
+  <title>Stříkané izolace Brno a celá ČR | ThermoVan</title>
+  <meta name="description" content="PUR pěna a připravovaný minerální nástřik pro stavby, technické prostory a dodávky. Centrála Brno, realizace po celé ČR.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
@@ -28,7 +28,9 @@
 
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: 112px;
     }
+
 
     body {
       margin: 0;
@@ -2227,6 +2229,233 @@
         flex-direction: column;
       }
     }
+
+    /* PUR + mineralni nastrik: rozhodovaci vrstva webu */
+    .hero .eyebrow {
+      color: #86EFAC;
+    }
+
+    .hero h1 {
+      max-width: 1420px;
+      font-size: clamp(58px, 6.2vw, 112px);
+      line-height: .92;
+    }
+
+    .hero-actions .btn-calculator {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 56px;
+      padding: 15px 24px;
+      border: 1px solid rgba(255,255,255,.42);
+      border-radius: 14px;
+      color: #fff;
+      background: rgba(255,255,255,.08);
+      font-weight: 800;
+      backdrop-filter: blur(12px);
+    }
+
+    .cards {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      min-height: 590px;
+    }
+
+    .cards .card::before {
+      height: 330px;
+    }
+
+    .card h3 {
+      font-size: clamp(28px, 2.5vw, 42px);
+    }
+
+    .service-status {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      z-index: 3;
+      padding: 8px 12px;
+      border: 1px solid rgba(255,255,255,.35);
+      border-radius: 999px;
+      color: #07130c;
+      background: #86EFAC;
+      box-shadow: 0 10px 30px rgba(0,0,0,.18);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    .mineral-card::before {
+      background:
+        linear-gradient(145deg, rgba(255,255,255,.05), rgba(255,255,255,0)),
+        repeating-linear-gradient(120deg, rgba(255,255,255,.13) 0 2px, transparent 2px 12px),
+        radial-gradient(circle at 25% 20%, #94A3B8, transparent 36%),
+        linear-gradient(135deg, #334155, #0F172A) !important;
+    }
+
+    #porovnani {
+      position: relative;
+      overflow: hidden;
+      color: #fff;
+      background:
+        radial-gradient(circle at 82% 10%, rgba(34,197,94,.2), transparent 28%),
+        linear-gradient(135deg, #07101d, #111827);
+    }
+
+    #porovnani .section-head p,
+    #pena .section-intro {
+      max-width: 820px;
+      margin: 20px 0 0;
+      color: rgba(255,255,255,.72);
+      font-size: 19px;
+    }
+
+    .technology-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .technology-card {
+      min-height: 430px;
+      padding: 32px;
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 24px;
+      background: rgba(255,255,255,.07);
+      box-shadow: 0 28px 80px rgba(0,0,0,.2);
+      backdrop-filter: blur(14px);
+    }
+
+    .technology-card .technology-label {
+      display: inline-flex;
+      margin-bottom: 28px;
+      padding: 7px 10px;
+      border-radius: 999px;
+      color: #86EFAC;
+      background: rgba(34,197,94,.12);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+
+    .technology-card h3 {
+      margin: 0 0 12px;
+      font-family: Sora, Inter, sans-serif;
+      font-size: clamp(27px, 2.4vw, 38px);
+      line-height: 1.05;
+    }
+
+    .technology-card p {
+      color: rgba(255,255,255,.7);
+      font-size: 17px;
+    }
+
+    .technology-card ul {
+      display: grid;
+      gap: 10px;
+      margin: 24px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .technology-card li::before {
+      margin-right: 9px;
+      color: #4ADE80;
+      content: "✓";
+    }
+
+    .technology-note {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-top: 28px;
+      padding: 24px 28px;
+      border: 1px solid rgba(134,239,172,.28);
+      border-radius: 18px;
+      background: rgba(34,197,94,.09);
+    }
+
+    .technology-note p {
+      margin: 0;
+      color: rgba(255,255,255,.76);
+    }
+
+    .technology-note .btn {
+      flex: 0 0 auto;
+    }
+
+    @media (max-width: 1100px) {
+      .cards,
+      .technology-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        min-height: auto;
+      }
+    }
+
+    @media (max-width: 660px) {
+      html { scroll-padding-top: 82px; }
+
+      .nav {
+        min-height: 76px;
+        flex-wrap: nowrap;
+      }
+
+      .logo {
+        width: 250px;
+        min-width: 0;
+        min-height: 76px;
+        height: 76px;
+        padding-right: 18px;
+      }
+
+      .logo img {
+        width: 230px;
+        max-height: 62px;
+      }
+
+      .menu,
+      .actions {
+        display: none;
+      }
+
+      .mobile-toggle {
+        display: block;
+        flex: 0 0 44px;
+        color: #fff;
+        border-color: rgba(255,255,255,.25);
+        background: rgba(255,255,255,.08);
+      }
+
+      .menu.is-open { display: grid; }
+
+      .hero h1 {
+        font-size: clamp(44px, 12vw, 58px);
+        line-height: .95;
+      }
+
+      .technology-card {
+        min-height: auto;
+        padding: 24px;
+      }
+
+      .technology-note {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .technology-note .btn {
+        width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
@@ -2237,7 +2466,7 @@
       </a>
       <nav class="menu" id="menu" aria-label="Hlavní navigace">
         <a href="#home">Úvod</a>
-        <a href="#pena">O nás</a>
+        <a href="#porovnani">Technologie</a>
         <a href="#sluzby">Služby</a>
         <a href="#reference">Reference</a>
         <a href="informace.html">Průvodce</a>
@@ -2245,7 +2474,7 @@
         <a href="#kontakt">Kontakt</a>
       </nav>
       <div class="actions">
-        <a class="btn" href="tel:+420773624748">+420 773 624 748</a>
+        <a class="btn" href="tel:+420703426566">+420 703 426 566</a>
         <button class="btn btn-primary" type="button" data-open-modal>Poptávka</button>
       </div>
       <button class="mobile-toggle" type="button" id="mobileToggle" aria-label="Otevřít menu" aria-controls="menu" aria-expanded="false"><span></span></button>
@@ -2255,20 +2484,20 @@
   <main>
     <section class="hero" id="home">
       <div class="container hero-content">
-        <div class="eyebrow">Bez tepelných mostů.</div>
+        <div class="eyebrow">Centrála Brno · realizace po celé ČR</div>
         <h1>
-          <span>Bez tepelných mostů.</span>
-          <span class="headline-accent">Bez kompromisů.</span>
+          <span>Izolace podle konstrukce.</span>
+          <span class="headline-accent">PUR pěna i minerální nástřik.</span>
         </h1>
-        <p class="lead">Prémiová PUR izolace staveb a dodávek. Rychlá realizace, silný účinek a čisté technické provedení.</p>
+        <p class="lead">Navrhneme vhodné řešení pro střechy, podkroví, podlahy, garáže, sklepy a dodávky. Neprodáváme jeden materiál na všechno.</p>
         <ul class="hero-benefits" aria-label="Hlavni vyhody">
-          <li>Úspora energií</li>
-          <li>Rychlá realizace</li>
-          <li>Bezešvá vrstva</li>
+          <li>Technické posouzení</li>
+          <li>PUR i minerální řešení</li>
+          <li>Centrála Brno</li>
         </ul>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#poptavka">Chci nezávaznou nabídku</a>
-          <a class="btn btn-calculator" href="#poptavka">Orientační kalkulačka ceny - online ihned</a>
+          <a class="btn btn-primary" href="#poptavka">Nechat posoudit zakázku</a>
+          <a class="btn btn-calculator" href="#porovnani">Porovnat technologie</a>
         </div>
       </div>
     </section>
@@ -2285,16 +2514,25 @@
               <div class="icon" aria-hidden="true">
                 <svg width="25" height="25" viewBox="0 0 24 24" fill="none"><path d="M3 11.5 12 4l9 7.5V21h-6v-6H9v6H3v-9.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
               </div>
-              <h3>Izolace staveb</h3>
+              <h3>PUR izolace staveb</h3>
               <p>PUR izolace střech, podkroví, stropů, podlah a dalších částí staveb. Souvislá vrstva pomáhá snížit tepelné ztráty.</p>
               <a class="service-link" href="#poptavka">Nezávazně poptat</a>
+            </article>
+            <article class="card mineral-card">
+              <span class="service-status">Připravujeme</span>
+              <div class="icon" aria-hidden="true">
+                <svg width="25" height="25" viewBox="0 0 24 24" fill="none"><path d="M4 18h16M6 18V9l6-4 6 4v9M9 12h6M9 15h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>Stříkaná minerální izolace</h3>
+              <p>Pro stropy garáží, sklepů a technických prostor se zvýšenými požárními nároky. Uvažovaný výrobek má třídu reakce na oheň A2-s1,d0; návrh vždy podle projektu.</p>
+              <a class="service-link" href="#poptavka">Předběžně konzultovat</a>
             </article>
             <article class="card" style="--service-image: url('assets/references/dodavka-pur-izolace.jpg')">
               <div class="icon" aria-hidden="true">
                 <svg width="25" height="25" viewBox="0 0 24 24" fill="none"><path d="M3 16V8h11l4 4h3v4h-2a3 3 0 0 1-6 0H9a3 3 0 0 1-6 0Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 19a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm10 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" stroke="currentColor" stroke-width="1.8"/></svg>
               </div>
               <h3>Izolace dodávek</h3>
-              <p>Izolace nákladových prostor pro chlazené, mražené i citlivé zboží. Lehká úprava vhodná pro profesionální provoz.</p>
+              <p>Tepelná izolace nákladových, pracovních a obytných vestaveb. Izolační vrstvu navrhujeme jako součást celkové skladby vozu.</p>
               <a class="service-link" href="#poptavka">Nezávazně poptat</a>
             </article>
           </div>
@@ -2302,10 +2540,44 @@
       </div>
     </section>
 
+    <section id="porovnani">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ne jeden materiál na všechno</h2>
+          <p>Nejdřív řešíme konstrukci, vlhkost, požární požadavky a způsob používání. Teprve potom doporučíme technologii a vhodnou skladbu.</p>
+        </div>
+        <div class="technology-grid">
+          <article class="technology-card">
+            <span class="technology-label">PUR · otevřená buňka</span>
+            <h3>Lehká vrstva do členitých konstrukcí</h3>
+            <p>Vhodná zejména pro podkroví, střechy, stropy a dutiny, kde je důležité souvisle vyplnit nepravidelné detaily.</p>
+            <ul><li>Nízká hmotnost</li><li>Rychlé vyplnění detailů</li><li>Návrh skladby podle konstrukce</li></ul>
+          </article>
+          <article class="technology-card">
+            <span class="technology-label">PUR · uzavřená buňka</span>
+            <h3>Pevnější řešení pro náročnější použití</h3>
+            <p>Hutnější pěna pro podlahy, základy, technické aplikace a vozidla, kde jsou vyšší nároky na pevnost a nízkou nasákavost.</p>
+            <ul><li>Vyšší mechanická odolnost</li><li>Nízká tepelná vodivost</li><li>Vhodná do omezeného prostoru</li></ul>
+          </article>
+          <article class="technology-card">
+            <span class="technology-label">Minerální nástřik · připravujeme</span>
+            <h3>Pro požárně náročné technické prostory</h3>
+            <p>Bezešvá minerální izolace pro stropy garáží, sklepů a technických prostor. Uvažovaný výrobek má třídu reakce na oheň A2-s1,d0 a λ 0,035 W/(m·K).</p>
+            <ul><li>Minerální základ, A2-s1,d0</li><li>Tepelná i akustická funkce</li><li>Návrh podle požárního projektu</li></ul>
+          </article>
+        </div>
+        <div class="technology-note">
+          <p><strong>Minerální nástřik připravujeme.</strong> Přijímáme předběžné konzultace; dostupnost a finální skladbu potvrdíme podle projektu a autorizace systému.</p>
+          <a class="btn btn-primary" href="#poptavka">Probrat zakázku</a>
+        </div>
+      </div>
+    </section>
+
     <section class="band" id="pena">
       <div class="container">
         <div class="section-head">
-          <h2>PUR izolace, která funguje</h2>
+          <h2>Dvě technologie. Jedno správné řešení.</h2>
+          <p class="section-intro">PUR pěna se hodí tam, kde rozhoduje souvislá vrstva, členité detaily nebo nízká hmotnost. Minerální nástřik doplní nabídku pro technické prostory se zvýšenými požárními nároky.</p>
         </div>
         <ul class="argument-grid" aria-label="Vyhody PUR peny">
           <li>Bez tepelných mostů</li>
@@ -2317,7 +2589,7 @@
         <div class="guide-strip">
           <div>
             <strong>Průvodce světem stříkaných izolací</strong>
-            <p>Podrobně vysvětlujeme typy PUR pěny, vhodné použití, cenu, dotace, přípravu prostoru i časté otázky.</p>
+            <p>Vysvětlujeme rozdíly mezi PUR pěnou a minerálním nástřikem, vhodné použití, cenu, přípravu prostoru i časté otázky.</p>
           </div>
           <a href="informace.html">Otevřít průvodce</a>
         </div>
@@ -2335,7 +2607,7 @@
           <div class="step"><b>2</b><h3>Konzultace</h3><p>Doporučíme vhodný postup.</p></div>
           <div class="step"><b>3</b><h3>Zaměření</h3><p>Ověříme rozsah a přístup.</p></div>
           <div class="step"><b>4</b><h3>Cenová nabídka</h3><p>Připravíme nezávaznou cenu.</p></div>
-          <div class="step"><b>5</b><h3>Realizace</h3><p>Provedeme aplikaci PUR pěny.</p></div>
+          <div class="step"><b>5</b><h3>Realizace</h3><p>Provedeme aplikaci zvolené izolace.</p></div>
           <div class="step"><b>6</b><h3>Předání</h3><p>Zkontrolujeme hotovou práci.</p></div>
         </div>
       </div>
@@ -2359,8 +2631,8 @@
     <section id="poptavka">
       <div class="container contact-grid">
         <div class="cta-band">
-          <h2>Spočítáme vám orientační cenu</h2>
-          <p>Vyplňte nezávaznou poptávku. Ozveme se s návrhem řešení a doplníme informace potřebné pro cenovou nabídku.</p>
+          <h2>Nejdřív správné řešení. Potom cena.</h2>
+          <p>Pošlete nám několik údajů a fotografií. Ozveme se s doporučením technologie a podklady potřebnými pro cenovou nabídku.</p>
         </div>
         <form class="form-card" id="contactForm">
           <div class="form-grid">
@@ -2379,14 +2651,15 @@
             <div>
               <label for="kind">Typ služby</label>
               <select id="kind" name="kind">
-                <option>Izolace stavby</option>
+                <option>PUR izolace stavby</option>
+                <option>Stříkaná minerální izolace</option>
                 <option>Izolace dodávky</option>
-                <option>Jiné</option>
+                <option>Nevím – potřebuji doporučit</option>
               </select>
             </div>
             <div class="full">
               <label for="place">Lokalita realizace</label>
-              <input id="place" name="place" placeholder="Např. Opava, Ostrava, okolí">
+              <input id="place" name="place" placeholder="Např. Brno, Vyškov, Znojmo nebo jiná lokalita">
             </div>
             <div class="full">
               <label for="message">Stručný popis zakázky</label>
@@ -2414,8 +2687,8 @@
       <img class="footer-logo" src="assets/logo-thermovan.png" alt="THERMOVAN s.r.o.">
       <div class="footer-contact">
         <strong>THERMOVAN s.r.o.</strong><br>
-        <a class="footer-phone" href="tel:+420773624748">+420 773 624 748</a> · <a class="footer-email" href="mailto:info@thermovan.cz">info@thermovan.cz</a><br>
-        <span class="footer-area">Česká republika</span> · <span class="footer-ids">IČO bude doplněno</span> · © 2026
+        <a class="footer-phone" href="tel:+420703426566">+420 703 426 566</a> · <a class="footer-email" href="mailto:info@thermovan.cz">info@thermovan.cz</a><br>
+        <span class="footer-area">Centrála Brno · realizace po celé ČR</span> · <span class="footer-ids">IČO bude doplněno</span> · © 2026
       </div>
     </div>
   </footer>
@@ -2446,10 +2719,11 @@
           <div>
             <label for="modalType">Typ zakázky</label>
             <select id="modalType">
-              <option>Střecha / podkroví</option>
-              <option>Strop / půda</option>
-              <option>Podlaha / základy</option>
-              <option>Dodávka</option>
+              <option>PUR – střecha / podkroví</option>
+              <option>PUR – podlaha / základy</option>
+              <option>Minerální nástřik – garáž / sklep</option>
+              <option>Izolace dodávky</option>
+              <option>Nevím – potřebuji doporučit</option>
             </select>
           </div>
           <div class="full">
@@ -2631,7 +2905,7 @@
 
       if (content.pur) {
         text(document.querySelector('#pena h2'), content.pur.title);
-        text(document.querySelector('#pena p'), content.pur.text);
+        text(document.querySelector('#pena .section-intro'), content.pur.text);
         const argumentList = document.querySelector('.argument-grid');
         if (argumentList && Array.isArray(content.pur.arguments)) {
           argumentList.innerHTML = content.pur.arguments.map(item => `<li>${escapeHtml(item)}</li>`).join('');
@@ -2685,6 +2959,8 @@
         if (footerIds) {
           text(footerIds, `IČO ${content.contact.ico || 'bude doplněno'} · DIČ ${content.contact.dic || 'bude doplněno'}`);
         }
+        const footerArea = document.querySelector('.footer-area');
+        if (footerArea) text(footerArea, content.contact.area);
       }
     }
 
@@ -2782,7 +3058,7 @@
       if (field) field.addEventListener('input', calculate);
     });
 
-    const revealItems = document.querySelectorAll('main > section:not(.hero), .card, .step, .calculator, .contact-box, .form-card');
+    const revealItems = document.querySelectorAll('.card, .technology-card, .technology-note, .step, .calculator, .contact-box, .form-card, .reference-card');
     revealItems.forEach(item => item.classList.add('reveal'));
 
     if ('IntersectionObserver' in window) {

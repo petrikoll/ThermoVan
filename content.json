@@ -1,20 +1,20 @@
 {
   "seo": {
-    "title": "Stříkaná PUR izolace staveb a dodávek | ThermoVan s.r.o.",
-    "description": "Profesionální izolace staveb a dodávek PUR pěnou. Souvislá vrstva bez tepelných mostů, technické posouzení, orientační cena a nezávazná poptávka."
+    "title": "Stříkané izolace Brno a celá ČR | PUR pěna a minerální nástřik | ThermoVan",
+    "description": "PUR pěna a připravovaný minerální nástřik pro stavby, technické prostory a dodávky. Centrála Brno, realizace po celé ČR."
   },
   "hero": {
-    "titleLine1": "Zateplujte chytře a levně.",
-    "titleLine2": "Bez tepelných mostů a kompromisů.",
-    "subtitle": "„Stříkaná PUR izolace pro střechy, podkroví, podlahy, technické prostory a dodávky. Souvislá vrstva bez spár, rychlá aplikace a řešení navržené podle konkrétní stavby nebo vozu.“",
-    "primaryCta": "Spočítat cenu izolace",
+    "titleLine1": "Izolace podle konstrukce.",
+    "titleLine2": "PUR pěna i minerální nástřik.",
+    "subtitle": "Navrhneme vhodné řešení pro střechy, podkroví, podlahy, garáže, sklepy a dodávky. Neprodáváme jeden materiál na všechno.",
+    "primaryCta": "Nechat posoudit zakázku",
     "phone": "+420 703 426 566",
     "image": "assets/references/hero-chatgpt-image-8-6-2026-02-10-00-1780878553.png",
     "supportText": "Pošlete rozměry, lokalitu a několik fotografií prostoru.",
     "benefits": [
-      "Úspora energií",
-      "Rychlá realizace",
-      "Bezešvá vrstva"
+      "Technické posouzení",
+      "PUR i minerální řešení",
+      "Centrála Brno"
     ]
   },
   "benefits": [
@@ -28,7 +28,7 @@
     },
     {
       "title": "Izolace dodávek, přívěsů a dalších vozů",
-      "text": "Izolace nákladových prostor pro chlazení, mrazení i běžné využití."
+      "text": "Tepelná izolace pracovních, obytných a nákladových vestaveb jako součást celkové skladby vozu."
     },
     {
       "title": "Kvalita a záruka",
@@ -37,13 +37,17 @@
   ],
   "services": [
     {
-      "title": "Izolace staveb",
+      "title": "PUR izolace staveb",
       "text": "PUR izolace střech, podkroví, stropů, podlah a dalších částí staveb. Souvislá vrstva pomáhá snížit tepelné ztráty.",
       "image": "assets/references/sluzba-st-1780880977.png"
     },
     {
+      "title": "Stříkaná minerální izolace",
+      "text": "Pro stropy garáží, sklepů a technických prostor se zvýšenými požárními nároky. Uvažovaný výrobek má třídu reakce na oheň A2-s1,d0; návrh vždy podle projektu."
+    },
+    {
       "title": "Izolace dodávek",
-      "text": "Izolace nákladových prostor pro chlazené, mražené i citlivé zboží. Lehká úprava vhodná pro profesionální provoz.",
+      "text": "Tepelná izolace nákladových, pracovních a obytných vestaveb. Izolační vrstvu navrhujeme jako součást celkové skladby vozu.",
       "image": "assets/references/sluzba-chatgpt-image-8-6-2026-02-10-00-1780881016.png"
     }
   ],
@@ -55,8 +59,8 @@
     "Technické posouzení podle konkrétní stavby nebo dodávky"
   ],
   "pur": {
-    "title": "PUR izolace, která funguje",
-    "text": "PUR pěna se nanáší přímo na podklad, kde expanduje a vytvoří souvislou izolační vrstvu. Typ pěny volíme podle konstrukce, vlhkostních podmínek a budoucího zatížení.",
+    "title": "Dvě technologie. Jedno správné řešení.",
+    "text": "PUR pěna se hodí tam, kde rozhoduje souvislá vrstva, členité detaily nebo nízká hmotnost. Minerální nástřik doplní nabídku pro technické prostory se zvýšenými požárními nároky.",
     "arguments": [
       "Bez tepelných mostů",
       "Dlouhá životnost",
@@ -84,7 +88,7 @@
     },
     {
       "title": "Realizace",
-      "text": "Provedeme aplikaci PUR pěny."
+      "text": "Provedeme aplikaci zvolené izolace."
     },
     {
       "title": "Předání",
@@ -125,11 +129,11 @@
     "company": "THERMOVAN s.r.o.",
     "phone": "+420 703 426 566",
     "email": "info@thermovan.cz",
-    "area": "Česká republika",
+    "area": "Centrála Brno · realizace po celé ČR",
     "ico": "19485236",
     "dic": "CZ19485236",
     "facebook": "#",
     "instagram": "#"
   },
-  "serviceBenefitsTitle": "Proč zvolit stříkanou PUR izolaci"
+  "serviceBenefitsTitle": "Proč zvolit stříkanou izolaci"
 }
